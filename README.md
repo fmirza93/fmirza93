@@ -1,7 +1,8 @@
 ## fmirza93
 Hey there, welcome to my profile!
 
-I’m passionate about growing in my career, picking up new tech skills, and making work life a little less overwhelming (and a lot more fun). Here, you'll find:
+I’m passionate about growing in my data science career, picking up new tech skills, and making work life a little less overwhelming (and a lot more fun). 
+Here, you'll find:
 
 * 🛠️ Projects I’m building or contributing to
 * 📚 Things I’ve learned while juggling work, deadlines, and debugging
